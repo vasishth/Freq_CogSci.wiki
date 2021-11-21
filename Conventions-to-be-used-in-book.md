@@ -71,3 +71,22 @@ Need to decide and be consistent on the following:
 * data frame rather than data-frame, and dataframe
 * Punctuation should always be contained within single or double quotes, e.g., when ending a sentence. So, write: "this is the end of a sentence." and not "this is the end of a sentence".
 
+* Add to header
+
+   options(
+       htmltools.dir.version = FALSE,
+       formatR.indent = 2,
+       width = 70,
+       digits = 3,
+       signif = 2,
+       warnPartialMatchAttr = FALSE,
+       warnPartialMatchDollar = FALSE,
+       # Don't use scientific notation:
+      scipen=10,
+      # tibbles:
+      tibble.width = Inf,
+      tibble.print_max = 3,
+      tibble.print_min = 3,
+      dplyr.summarise.inform = FALSE,
+    tinytex.clean = FALSE #keeps the aux file for xr package
+  )
